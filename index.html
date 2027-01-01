@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Daily Tasks</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 800px;
+            border-radius: 8px;
+        }
+
+        input, select, button {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            background-color: #eee;
+            margin: 10px 0;
+            padding: 12px;
+            border-radius: 5px;
+        }
+
+        .priority-low {
+            color: green;
+            font-weight: bold;
+        }
+
+        .priority-medium {
+            color: orange;
+            font-weight: bold;
+        }
+
+        .priority-high {
+            color: red;
+            font-weight: bold;
+        }
+
+        .completed {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        @media screen and (max-width: 600px) {
+            section {
+                width: auto;
+                margin: 10px;
+            }
+
+            input, select, button {
+                display: block;
+                width: 100%;
+                box-sizing: border-box;
+                margin: 8px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Daily Tasks</h1>
+    <p>Organize your daily activities easily</p>
+</header>
+
+<section>
+    <h2>Add a New Task</h2>
+
+    <form>
+        <input type="text" placeholder="Enter task title" required>
+
+        <input type="date" required>
+
+        <select>
+            <option>Low Priority</option>
+            <option>Medium Priority</option>
+            <option>High Priority</option>
+        </select>
+
+        <button type="button">Add Task</button>
+    </form>
+
+    <h2>My Tasks</h2>
+
+    <button>All</button>
+    <button>Active</button>
+    <button>Completed</button>
+
+    <ul>
+        <li>
+            <input type="checkbox">
+            Buy groceries -
+            <span class="priority-high">High Priority</span>
+            - Due: 2026-12-29
+            <button>Edit</button>
+            <button>Delete</button>
+        </li>
+
+        <li>
+            <input type="checkbox">
+            Clean the room -
+            <span class="priority-medium">Medium Priority</span>
+            - Due: 2026-12-30
+            <button>Edit</button>
+            <button>Delete</button>
+        </li>
+
+        <li>
+            <input type="checkbox">
+            Complete assignment -
+            <span class="priority-high">High Priority</span>
+            - Due: 2026-12-31
+            <button>Edit</button>
+            <button>Delete</button>
+        </li>
+
+        <li>
+            <input type="checkbox" checked>
+            <span class="completed">Read a book</span> -
+            <span class="priority-low">Low Priority</span>
+            - Due: 2026-12-27
+            <button>Edit</button>
+            <button>Delete</button>
+        </li>
+
+        <li>
+            <input type="checkbox">
+            Exercise daily -
+            <span class="priority-medium">Medium Priority</span>
+            - Due: 2027-01-01
+            <button>Edit</button>
+            <button>Delete</button>
+        </li>
+    </ul>
+</section>
+
+</body>
+</html>
